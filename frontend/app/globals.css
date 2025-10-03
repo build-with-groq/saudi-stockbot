@@ -24,6 +24,10 @@
     --input: 240 5.9% 90%;
     --ring: 240 10% 3.9%;
     --radius: 0.5rem;
+    
+    /* Font variables */
+    --font-inter: 'Inter', sans-serif;
+    --font-arabic: 'Noto Sans Arabic', sans-serif;
   }
 
   .dark {
@@ -56,6 +60,20 @@
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* RTL Support */
+  [dir="rtl"] {
+    font-family: var(--font-arabic), sans-serif;
+  }
+  
+  [dir="ltr"] {
+    font-family: var(--font-inter), sans-serif;
+  }
+  
+  /* RTL-specific adjustments */
+  [dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
   }
 }
 

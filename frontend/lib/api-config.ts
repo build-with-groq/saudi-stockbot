@@ -26,7 +26,7 @@ export const buildApiUrl = (
 }
 
 export const apiClient = {
-  async post<T>(endpoint: keyof typeof API_CONFIG.ENDPOINTS, data: any): Promise<T> {
+  async post<T>(endpoint: keyof typeof API_CONFIG.ENDPOINTS, data: unknown): Promise<T> {
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), API_CONFIG.TIMEOUT)
 

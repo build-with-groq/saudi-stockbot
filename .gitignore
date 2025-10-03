@@ -1,34 +1,42 @@
-/bin/
-/build/
-/*.exe
-/*.dll
-/*.so
-/*.dylib
-/vendor/
-
-coverage.out
-
-.env*
-!.env.example
-
-*.log
-
-.DS_Store
-.vscode/
-.idea/
-
+# Operating System
 .DS_Store
 Thumbs.db
 
-/node_modules
+# IDEs
+.vscode/
+.idea/
 
-/.next/
-/out/
+# Go (Backend)
+bin/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+vendor/
+coverage.out
 
+# Node.js (Frontend)
+node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
+# Next.js (Frontend)
+.next/
+out/
+
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Environment Variables
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Vercel
+.vercel

@@ -24,10 +24,10 @@ type ChatMessageBlock struct {
 }
 
 type ParametersRequest struct {
-	Type                 string                 `json:"type"`
-	Required             []string               `json:"required"`
-	AdditionalProperties bool                   `json:"additionalProperties"`
-	Properties           map[string]interface{} `json:"properties"`
+	Type                 string         `json:"type"`
+	Required             []string       `json:"required"`
+	AdditionalProperties bool           `json:"additionalProperties"`
+	Properties           map[string]any `json:"properties"`
 }
 
 type ToolCallFunctionRequest struct {
@@ -48,7 +48,7 @@ type ChatRequest struct {
 	MaxCompletionTokens int                `json:"max_completion_tokens"`
 	TopP                float32            `json:"top_p"`
 	Stream              bool               `json:"stream"`
-	Stop                interface{}        `json:"stop"`
+	Stop                any                `json:"stop"`
 	Tools               []ToolCallRequest  `json:"tools"`
 	ToolChoice          string             `json:"tool_choice"`
 }

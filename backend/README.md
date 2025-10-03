@@ -105,4 +105,12 @@ Response 200
 
 ## License
 
+<<<<<<< Updated upstream
 MIT License.
+=======
+Licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+*Developed by **Mshari Alaeena** at Groq • [LinkedIn](https://www.linkedin.com/in/malaeena/).*
+>>>>>>> Stashed changes
