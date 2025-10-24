@@ -75,8 +75,8 @@ func (l *LLMClient) Chat(ctx context.Context, messages []dto.Message, answerCont
 					Description: "Search for a company's stocks by giving the company name",
 					Parameters: ParametersRequest{
 						Type: "object",
-						Properties: map[string]interface{}{
-							"companyName": map[string]interface{}{
+						Properties: map[string]any{
+							"companyName": map[string]any{
 								"type":        "string",
 								"description": "The name of the company to search for",
 							},
@@ -92,8 +92,8 @@ func (l *LLMClient) Chat(ctx context.Context, messages []dto.Message, answerCont
 					Description: "Get detailed company stock prices since last month by giving the company tadawul id",
 					Parameters: ParametersRequest{
 						Type: "object",
-						Properties: map[string]interface{}{
-							"tadawulID": map[string]interface{}{
+						Properties: map[string]any{
+							"tadawulID": map[string]any{
 								"type":        "string",
 								"description": "The tadawul id of the company to search for",
 							},

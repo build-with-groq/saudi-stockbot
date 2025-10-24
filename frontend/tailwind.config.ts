@@ -53,7 +53,6 @@ const config: Config = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        // Custom colors for Saudi StockBot
         teal: {
           50: "#f0fdfa",
           100: "#ccfbf1",

@@ -21,14 +21,14 @@ const (
 )
 
 type LLMResponse struct {
-	Answer string      `json:"answer"`
-	Stocks interface{} `json:"stocks"`
-	Chart  Chart       `json:"chart"`
+	Answer string `json:"answer"`
+	Stocks any    `json:"stocks"`
+	Chart  Chart  `json:"chart"`
 }
 
 type Context struct {
-	Chart  string      `json:"chart"`
-	Stocks interface{} `json:"stocks"`
+	Chart  string `json:"chart"`
+	Stocks any    `json:"stocks"`
 }
 
 type ChatRequestDTO struct {

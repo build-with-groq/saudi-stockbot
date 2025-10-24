@@ -1,7 +1,7 @@
 "use client"
 
 import { useRouter } from "next/navigation"
-import { ArrowLeft, TrendingUp, TrendingDown, BarChart3, PieChart, Activity } from "lucide-react"
+import { ArrowLeft, TrendingUp, TrendingDown, LineChart, PieChart, Activity } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
@@ -43,17 +43,14 @@ export default function DashboardPage() {
             </Button>
             <div className="flex items-center space-x-3">
               <div className="w-8 h-8 bg-gradient-to-br from-teal-500 to-teal-600 rounded-lg flex items-center justify-center">
-                <BarChart3 className="w-5 h-5 text-white" />
+                <LineChart className="w-5 h-5 text-white" />
               </div>
               <h1 className="text-xl font-bold text-gray-900">Market Dashboard</h1>
             </div>
           </div>
           <div className="flex items-center space-x-4">
-            <Button variant="ghost" onClick={() => router.push("/chat")} className="hover:bg-gray-100 rounded-lg">
+            <Button variant="ghost" onClick={() => router.push("/")} className="hover:bg-gray-100 rounded-lg">
               Chat
-            </Button>
-            <Button variant="ghost" onClick={() => router.push("/portfolio")} className="hover:bg-gray-100 rounded-lg">
-              Portfolio
             </Button>
             <div className="flex items-center space-x-2">
               <div className="w-2 h-2 bg-teal-400 rounded-full animate-pulse"></div>
@@ -214,17 +211,10 @@ export default function DashboardPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-4">Quick Actions</h3>
           <div className="flex flex-wrap gap-4">
             <Button
-              onClick={() => router.push("/chat")}
+              onClick={() => router.push("/")}
               className="bg-teal-500 hover:bg-teal-600 text-white rounded-xl px-6 py-3"
             >
               Ask StockBot
-            </Button>
-            <Button
-              onClick={() => router.push("/portfolio")}
-              variant="outline"
-              className="border-gray-300 text-gray-700 hover:bg-gray-50 rounded-xl px-6 py-3"
-            >
-              View Portfolio
             </Button>
             <Button
               variant="outline"
